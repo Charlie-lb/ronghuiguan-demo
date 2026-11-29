@@ -1,0 +1,4 @@
+# Optional spreadsheet tooling; the web application runs with Node.js alone.
+openpyxl==3.1.5
+et-xmlfile==2.0.0
+xlrd==2.0.2
