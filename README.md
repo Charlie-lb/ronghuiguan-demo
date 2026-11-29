@@ -1,4 +1,17 @@
-# 容汇馆内网管理系统 · 本地演示版
+# Ronghuiguan Salon Management Demo · 容汇馆内网管理系统
+
+A local prototype for a small salon that keeps customer records, tracks appointments and treatments, and summarizes payments by month. The demo uses fictional records. In the sample visit, Xiaolin provides a treatment valued at CNY 120 and Xiaohe pays CNY 80 through WeChat Pay. The monthly report shows both amounts so a reviewer can trace each figure back to its source.
+
+## Run the demo
+
+1. Install **Node.js 24.x** and download the repository using **Code → Download ZIP**. Extract the ZIP and open the folder containing `server.mjs`.
+2. From that folder, run `node server.mjs`. On Windows you can also double-click `start-demo.cmd`. Keep the terminal open and visit [the demo on your computer](http://127.0.0.1:8878/).
+3. The interface is in Chinese. On the first screen, enter a display name, a username such as `demo_admin`, and a password of at least 12 characters containing a letter and a digit. Click **创建账号并进入工作台** to create your local administrator account and load the fictional sample.
+4. Open **业务登记** (Business records) to see the treatment and payment. Open **月度报表** (Monthly report) and select the month in which you first created the account. You should see one service, one customer, CNY 120 in services and CNY 80 in payments.
+
+The frontend uses HTML, CSS and JavaScript. A Node.js server stores records in SQLite on the reviewer's computer. Run `node --run test` to check the application using temporary test data.
+
+## 中文说明
 
 用一个虚构门店展示顾客建档、人员与项目管理、到店服务、收款、预约和月报。小林为小禾做一次体验护理，服务消耗 120 元，小禾当天微信付款 80 元。打开月报可以看到，这两笔记录分别进入服务统计和收款统计。
 
